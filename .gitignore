@@ -1,0 +1,8 @@
+posture_env312/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.db
+.env
+.streamlit/secrets.toml
